@@ -50,7 +50,7 @@ Available commands:
 def main():
     config = Config()
     github_client = GitHubClient(config.github_token)
-    notifier = Notifier(config.notification_settings)
+    notifier = Notifier(config.slack_webhook_url)
     report_generator = ReportGenerator()
     subscription_manager = SubscriptionManager(config.subscriptions_file)
     

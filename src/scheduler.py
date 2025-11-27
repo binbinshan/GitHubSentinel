@@ -12,6 +12,7 @@ class Scheduler:
     def start(self):
         while True:
             self.run()
+            print("Scheduler started...")  # 添加调试输出
             time.sleep(self.interval)
     
     def run(self):
